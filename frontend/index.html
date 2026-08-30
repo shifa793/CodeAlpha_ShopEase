@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase - Online Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">ShopEase</h1>
+
+            <div class="nav-links">
+                <a href="#">Home</a>
+                <a href="#products">Products</a>
+                <a href="login.html">Login</a>
+              <a href="#cart" class="cart-link">
+               🛒 Cart <span id="cart-count">0</span>
+</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Shop Smart. Shop Easy.</h2>
+            <p>Discover quality products at great prices.</p>
+            <a href="#products" class="shop-btn">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <main>
+        <section id="products" class="products-section">
+            <h2>Our Products</h2>
+
+            <div id="product-container" class="product-container">
+                <!-- Products will be added using JavaScript -->
+            </div>
+        </section>
+    </main>
+    <section id="cart" class="cart-section">
+    <h2>Shopping Cart</h2>
+
+    <div id="cart-container">
+        <p>Your cart is empty.</p>
+    </div>
+
+    <div class="cart-total">
+        <h3>Total: ₹<span id="cart-total">0</span></h3>
+        <button id="checkout-btn">Proceed to Checkout</button>
+    </div>
+</section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 ShopEase. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

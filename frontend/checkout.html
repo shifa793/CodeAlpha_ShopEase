@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout - ShopEase</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <h1 class="logo">
+                ShopEase
+            </h1>
+
+            <div class="nav-links">
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="index.html#products">
+                    Products
+                </a>
+
+                <a href="index.html#cart">
+                    🛒 Cart
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- CHECKOUT PAGE -->
+
+    <main class="checkout-page">
+
+        <div class="checkout-container">
+
+            <h2>
+                Checkout
+            </h2>
+
+            <p class="checkout-subtitle">
+                Complete your order
+            </p>
+
+
+            <form id="checkoutForm">
+
+                <!-- DELIVERY -->
+
+                <h3>
+                    Delivery Information
+                </h3>
+
+
+                <input
+                    type="text"
+                    id="fullName"
+                    name="fullName"
+                    placeholder="Full Name"
+                    required
+                >
+
+
+                <input
+                    type="text"
+                    id="address"
+                    name="address"
+                    placeholder="Complete Address"
+                    required
+                >
+
+
+                <input
+                    type="text"
+                    id="city"
+                    name="city"
+                    placeholder="City"
+                    required
+                >
+
+
+                <input
+                    type="text"
+                    id="pincode"
+                    name="pincode"
+                    placeholder="PIN Code"
+                    maxlength="6"
+                    inputmode="numeric"
+                    required
+                >
+
+
+                <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="Phone Number"
+                    maxlength="10"
+                    inputmode="numeric"
+                    required
+                >
+
+
+                <!-- ORDER SUMMARY -->
+
+                <h3>
+                    Order Summary
+                </h3>
+
+
+                <div id="checkout-items">
+
+                    <p>
+                        Loading cart...
+                    </p>
+
+                </div>
+
+
+                <div class="checkout-total">
+
+                    <h3>
+
+                        Total:
+                        ₹<span id="checkout-total">
+                            0
+                        </span>
+
+                    </h3>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="checkout-submit"
+                >
+                    Place Order
+                </button>
+
+            </form>
+
+
+            <!-- MESSAGE -->
+
+            <p id="checkout-message"></p>
+
+
+            <!-- SUCCESS -->
+
+            <div
+                id="order-success"
+                style="display: none;"
+            >
+
+                <h2>
+                    🎉 Order Placed Successfully!
+                </h2>
+
+                <p>
+                    Thank you,
+                    <span id="success-name"></span>.
+                </p>
+
+                <p>
+                    Your Order ID:
+                    <strong id="success-order-id"></strong>
+                </p>
+
+                <p>
+                    Total Amount:
+                    ₹<strong id="success-total"></strong>
+                </p>
+
+
+                <a
+                    href="index.html"
+                    class="continue-shopping"
+                >
+                    Continue Shopping
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            &copy; 2026 ShopEase.
+            All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="checkout.js"></script>
+
+</body>
+
+</html>
